@@ -1,0 +1,117 @@
+/**
+ * Product Data - Mattress catalog data
+ * This would typically come from an API/database
+ */
+
+export const mattressData = [
+  {
+    id: 1,
+    name: "CloudRest Original",
+    brand: "DreamWell",
+    price: 899,
+    originalPrice: 1199,
+    sizes: ["Twin", "Full", "Queen", "King", "Cal King"],
+    firmness: "Medium",
+    firmnessLevel: 5,
+    rating: 4.8,
+    reviewCount: 2847,
+    image: "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=600&h=400&fit=crop",
+    description: "Our signature hybrid mattress combines memory foam comfort with innerspring support for the perfect night's sleep.",
+    features: ["12\" Profile", "Cooling Gel Memory Foam", "Individually Wrapped Coils", "365-Night Trial"],
+    materials: ["CertiPUR-US® Certified Foam", "Recycled Steel Coils", "Organic Cotton Cover"],
+    warranty: "Lifetime Warranty",
+    profile: "12\""
+  },
+  {
+    id: 2,
+    name: "Arctic Chill Pro",
+    brand: "DreamWell",
+    price: 1299,
+    originalPrice: 1599,
+    sizes: ["Twin", "Full", "Queen", "King", "Cal King"],
+    firmness: "Medium-Firm",
+    firmnessLevel: 6,
+    rating: 4.9,
+    reviewCount: 1523,
+    image: "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=600&h=400&fit=crop",
+    description: "Advanced cooling technology keeps you comfortable all night with phase-change materials and breathable design.",
+    features: ["14\" Profile", "Phase-Change Cooling", "Zoned Support System", "365-Night Trial"],
+    materials: ["Arctic Gel Foam", "Copper-Infused Memory Foam", "Tencel™ Cover"],
+    warranty: "Lifetime Warranty",
+    profile: "14\""
+  },
+  {
+    id: 3,
+    name: "Natural Serenity",
+    brand: "EcoSleep",
+    price: 1899,
+    originalPrice: 2299,
+    sizes: ["Twin", "Full", "Queen", "King"],
+    firmness: "Medium-Soft",
+    firmnessLevel: 4,
+    rating: 4.7,
+    reviewCount: 892,
+    image: "https://images.unsplash.com/photo-1566665797739-1674de7a421a?w=600&h=400&fit=crop",
+    description: "100% organic and natural materials for the eco-conscious sleeper who refuses to compromise on comfort.",
+    features: ["11\" Profile", "GOTS Certified Organic", "Natural Latex Core", "365-Night Trial"],
+    materials: ["Organic Dunlop Latex", "Organic Wool", "Organic Cotton"],
+    warranty: "25-Year Warranty",
+    profile: "11\""
+  },
+  {
+    id: 4,
+    name: "BackCare Plus",
+    brand: "OrthoRest",
+    price: 1099,
+    originalPrice: 1399,
+    sizes: ["Twin", "Full", "Queen", "King", "Cal King"],
+    firmness: "Firm",
+    firmnessLevel: 8,
+    rating: 4.6,
+    reviewCount: 3241,
+    image: "https://images.unsplash.com/photo-1540518614846-7eded433c457?w=600&h=400&fit=crop",
+    description: "Engineered with orthopedic specialists for optimal spinal alignment and pressure relief.",
+    features: ["13\" Profile", "Lumbar Zone Support", "High-Density Base", "365-Night Trial"],
+    materials: ["HD Polyfoam", "Gel Memory Foam", "Bamboo Charcoal Layer"],
+    warranty: "Lifetime Warranty",
+    profile: "13\""
+  },
+  {
+    id: 5,
+    name: "Plush Paradise",
+    brand: "LuxeSleep",
+    price: 2499,
+    originalPrice: 2999,
+    sizes: ["Queen", "King", "Cal King"],
+    firmness: "Soft",
+    firmnessLevel: 3,
+    rating: 4.9,
+    reviewCount: 567,
+    image: "https://images.unsplash.com/photo-1629140727571-9b5c6f6267b4?w=600&h=400&fit=crop",
+    description: "Ultimate luxury pillow-top mattress with hand-tufted details and premium cashmere blend cover.",
+    features: ["16\" Profile", "Euro Pillow Top", "Hand-Tufted", "365-Night Trial"],
+    materials: ["Cashmere Blend Cover", "Talalay Latex", "Micro-Coil Comfort Layer"],
+    warranty: "Lifetime Warranty",
+    profile: "16\""
+  },
+  {
+    id: 6,
+    name: "Budget Comfort",
+    brand: "RestEasy",
+    price: 449,
+    originalPrice: 599,
+    sizes: ["Twin", "Full", "Queen", "King"],
+    firmness: "Medium",
+    firmnessLevel: 5,
+    rating: 4.4,
+    reviewCount: 5123,
+    image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&h=400&fit=crop",
+    description: "Quality sleep doesn't have to break the bank. Our most affordable option without sacrificing comfort.",
+    features: ["10\" Profile", "Memory Foam Comfort", "Motion Isolation", "180-Night Trial"],
+    materials: ["CertiPUR-US® Foam", "Polyester Knit Cover", "Support Foam Base"],
+    warranty: "10-Year Warranty",
+    profile: "10\""
+  }
+];
+
+export default mattressData;
